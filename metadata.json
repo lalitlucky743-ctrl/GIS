@@ -1,0 +1,6 @@
+{
+  "name": "GeoExplore Uttarakhand",
+  "description": "Interactive GIS smart tourism platform for exploring Uttarakhand's attractions, lakes, temples, trekking routes, hotels, viewpoints, and district analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
